@@ -7,18 +7,18 @@ Currently learning [Rust] :crab:, game development, software security and deep l
 #### 🔭 Currently working on
 
 
-- [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) (today)
-- [ShenMian/notes](https://github.com/ShenMian/notes) (1 day ago)
+- [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) (1 day ago)
+- [ShenMian/notes](https://github.com/ShenMian/notes) (2 days ago)
 
 <details><summary>more...</summary>
 
-1. [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) (today)
-1. [ShenMian/notes](https://github.com/ShenMian/notes) (1 day ago)
-1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) (3 days ago)
+1. [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) (1 day ago)
+1. [ShenMian/notes](https://github.com/ShenMian/notes) (2 days ago)
+1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) (4 days ago)
 1. [ShenMian/sokoban-rs](https://github.com/ShenMian/sokoban-rs) (1 week ago)
 1. [sokoban-lab/.github](https://github.com/sokoban-lab/.github) (1 week ago)
-1. [sokoban-lab/festival-rs](https://github.com/sokoban-lab/festival-rs) (1 week ago)
-1. [ShenMian/soukoban-cli](https://github.com/ShenMian/soukoban-cli) (1 week ago)
+1. [sokoban-lab/festival-rs](https://github.com/sokoban-lab/festival-rs) (2 weeks ago)
+1. [ShenMian/soukoban-cli](https://github.com/ShenMian/soukoban-cli) (2 weeks ago)
 1. [ShenMian/soukoban](https://github.com/ShenMian/soukoban) (2 weeks ago)
 1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) (2 weeks ago)
 1. [ShenMian/dotfiles](https://github.com/ShenMian/dotfiles) (2 weeks ago)
@@ -54,7 +54,7 @@ Currently learning [Rust] :crab:, game development, software security and deep l
 
 1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) ([v0.0.6](https://github.com/ShenMian/inline-translator/releases/tag/v0.0.6), 1 week ago) - A lean inline web page translator.
 1. [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) ([v0.1.2](https://github.com/sokoban-lab/sokovision/releases/tag/v0.1.2), 1 week ago) - Recognize Sokoban boards from screenshots and export them to XSB format.
-1. [sokoban-lab/festival-rs](https://github.com/sokoban-lab/festival-rs) ([v0.1.5](https://github.com/sokoban-lab/festival-rs/releases/tag/v0.1.5), 1 week ago) - An AI-assisted Rust port of Festival.
+1. [sokoban-lab/festival-rs](https://github.com/sokoban-lab/festival-rs) ([v0.1.5](https://github.com/sokoban-lab/festival-rs/releases/tag/v0.1.5), 2 weeks ago) - An AI-assisted Rust port of Festival.
 1. [sokoban-lab/sokofetch](https://github.com/sokoban-lab/sokofetch) ([v0.1.4](https://github.com/sokoban-lab/sokofetch/releases/tag/v0.1.4), 1 month ago) - Fetch a Sokoban Online author&#39;s levels into an XSB level collection.
 1. [ShenMian/tracker](https://github.com/ShenMian/tracker) ([v0.2.2](https://github.com/ShenMian/tracker/releases/tag/v0.2.2), 1 month ago) - A terminal-based real-time satellite tracking and orbit prediction application.
 1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) ([v0.1.7](https://github.com/ShenMian/sokoban/releases/tag/v0.1.7), 1 month ago) - A Sokoban game built with Godot and Rust.
