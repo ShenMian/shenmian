@@ -7,21 +7,21 @@ Currently learning [Rust] :crab:, game development, software security and deep l
 #### 🔭 Currently working on
 
 
-- [ShenMian/telegram-llm-bot](https://github.com/ShenMian/telegram-llm-bot) (6 days ago)
-- [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) (1 week ago)
+- [ShenMian/sokoban-rs](https://github.com/ShenMian/sokoban-rs) (today)
+- [ShenMian/tracker](https://github.com/ShenMian/tracker) (today)
 
 <details><summary>more...</summary>
 
+1. [ShenMian/sokoban-rs](https://github.com/ShenMian/sokoban-rs) (today)
+1. [ShenMian/tracker](https://github.com/ShenMian/tracker) (today)
 1. [ShenMian/telegram-llm-bot](https://github.com/ShenMian/telegram-llm-bot) (6 days ago)
 1. [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) (1 week ago)
 1. [ShenMian/notes](https://github.com/ShenMian/notes) (1 week ago)
 1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) (1 week ago)
-1. [ShenMian/sokoban-rs](https://github.com/ShenMian/sokoban-rs) (2 weeks ago)
 1. [sokoban-lab/.github](https://github.com/sokoban-lab/.github) (2 weeks ago)
 1. [sokoban-lab/festival-rs](https://github.com/sokoban-lab/festival-rs) (2 weeks ago)
 1. [ShenMian/soukoban-cli](https://github.com/ShenMian/soukoban-cli) (2 weeks ago)
 1. [ShenMian/soukoban](https://github.com/ShenMian/soukoban) (3 weeks ago)
-1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) (3 weeks ago)
 </details>
 
 #### :hammer: Recent Pull Requests
