@@ -7,11 +7,12 @@ Currently learning [Rust] :crab:, game development, software security and deep l
 #### 🔭 Currently working on
 
 
+- [ShenMian/sokoban](https://github.com/ShenMian/sokoban) (today)
 - [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) (2 days ago)
-- [ShenMian/soukoban-cli](https://github.com/ShenMian/soukoban-cli) (3 days ago)
 
 <details><summary>more...</summary>
 
+1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) (today)
 1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) (2 days ago)
 1. [ShenMian/soukoban-cli](https://github.com/ShenMian/soukoban-cli) (3 days ago)
 1. [ShenMian/tracker](https://github.com/ShenMian/tracker) (3 days ago)
@@ -21,7 +22,6 @@ Currently learning [Rust] :crab:, game development, software security and deep l
 1. [ShenMian/notes](https://github.com/ShenMian/notes) (1 week ago)
 1. [sokoban-lab/.github](https://github.com/sokoban-lab/.github) (3 weeks ago)
 1. [sokoban-lab/festival-rs](https://github.com/sokoban-lab/festival-rs) (3 weeks ago)
-1. [ShenMian/soukoban](https://github.com/ShenMian/soukoban) (3 weeks ago)
 </details>
 
 #### :hammer: Recent Pull Requests
