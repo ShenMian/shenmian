@@ -7,18 +7,18 @@ Currently learning [Rust] :crab:, game development, software security and deep l
 #### 🔭 Currently working on
 
 
+- [ShenMian/tracker](https://github.com/ShenMian/tracker) (today)
 - [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) (3 days ago)
-- [ShenMian/sokoban-cpp](https://github.com/ShenMian/sokoban-cpp) (4 days ago)
 
 <details><summary>more...</summary>
 
+1. [ShenMian/tracker](https://github.com/ShenMian/tracker) (today)
 1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) (3 days ago)
+1. [ShenMian/gomoku](https://github.com/ShenMian/gomoku) (4 days ago)
 1. [ShenMian/sokoban-cpp](https://github.com/ShenMian/sokoban-cpp) (4 days ago)
 1. [ShenMian/uno-cpp](https://github.com/ShenMian/uno-cpp) (4 days ago)
-1. [ShenMian/gomoku](https://github.com/ShenMian/gomoku) (4 days ago)
 1. [ShenMian/soukoban-cli](https://github.com/ShenMian/soukoban-cli) (5 days ago)
 1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) (6 days ago)
-1. [ShenMian/tracker](https://github.com/ShenMian/tracker) (1 week ago)
 1. [ShenMian/sokoban-rs](https://github.com/ShenMian/sokoban-rs) (1 week ago)
 1. [ShenMian/telegram-llm-bot](https://github.com/ShenMian/telegram-llm-bot) (2 weeks ago)
 1. [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) (2 weeks ago)
