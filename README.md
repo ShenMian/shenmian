@@ -7,17 +7,17 @@ Currently learning [Rust] :crab:, game development, software security and deep l
 #### 🔭 Currently working on
 
 
-- [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) (2 days ago)
-- [ShenMian/sokoban-cpp](https://github.com/ShenMian/sokoban-cpp) (3 days ago)
+- [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) (3 days ago)
+- [ShenMian/sokoban-cpp](https://github.com/ShenMian/sokoban-cpp) (4 days ago)
 
 <details><summary>more...</summary>
 
-1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) (2 days ago)
-1. [ShenMian/sokoban-cpp](https://github.com/ShenMian/sokoban-cpp) (3 days ago)
-1. [ShenMian/uno-cpp](https://github.com/ShenMian/uno-cpp) (3 days ago)
-1. [ShenMian/gomoku](https://github.com/ShenMian/gomoku) (3 days ago)
-1. [ShenMian/soukoban-cli](https://github.com/ShenMian/soukoban-cli) (4 days ago)
-1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) (5 days ago)
+1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) (3 days ago)
+1. [ShenMian/sokoban-cpp](https://github.com/ShenMian/sokoban-cpp) (4 days ago)
+1. [ShenMian/uno-cpp](https://github.com/ShenMian/uno-cpp) (4 days ago)
+1. [ShenMian/gomoku](https://github.com/ShenMian/gomoku) (4 days ago)
+1. [ShenMian/soukoban-cli](https://github.com/ShenMian/soukoban-cli) (5 days ago)
+1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) (6 days ago)
 1. [ShenMian/tracker](https://github.com/ShenMian/tracker) (1 week ago)
 1. [ShenMian/sokoban-rs](https://github.com/ShenMian/sokoban-rs) (1 week ago)
 1. [ShenMian/telegram-llm-bot](https://github.com/ShenMian/telegram-llm-bot) (2 weeks ago)
@@ -47,12 +47,12 @@ Currently learning [Rust] :crab:, game development, software security and deep l
 #### :seedling: Latest releases I've contributed to
 
 
-- [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) ([v0.0.9](https://github.com/ShenMian/inline-translator/releases/tag/v0.0.9), 4 days ago) - A lean inline web page translator.
+- [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) ([v0.0.9](https://github.com/ShenMian/inline-translator/releases/tag/v0.0.9), 5 days ago) - A lean inline web page translator.
 - [ShenMian/tracker](https://github.com/ShenMian/tracker) ([v0.2.3](https://github.com/ShenMian/tracker/releases/tag/v0.2.3), 1 week ago) - A terminal-based real-time satellite tracking and orbit prediction application.
 
 <details><summary>more...</summary>
 
-1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) ([v0.0.9](https://github.com/ShenMian/inline-translator/releases/tag/v0.0.9), 4 days ago) - A lean inline web page translator.
+1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) ([v0.0.9](https://github.com/ShenMian/inline-translator/releases/tag/v0.0.9), 5 days ago) - A lean inline web page translator.
 1. [ShenMian/tracker](https://github.com/ShenMian/tracker) ([v0.2.3](https://github.com/ShenMian/tracker/releases/tag/v0.2.3), 1 week ago) - A terminal-based real-time satellite tracking and orbit prediction application.
 1. [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) ([v0.1.2](https://github.com/sokoban-lab/sokovision/releases/tag/v0.1.2), 3 weeks ago) - Recognize Sokoban boards from screenshots and export them to XSB format.
 1. [sokoban-lab/festival-rs](https://github.com/sokoban-lab/festival-rs) ([v0.1.5](https://github.com/sokoban-lab/festival-rs/releases/tag/v0.1.5), 4 weeks ago) - An AI-assisted Rust port of Festival.
