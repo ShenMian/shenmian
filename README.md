@@ -7,12 +7,12 @@ Currently learning [Rust] :crab:, game development, software security and deep l
 #### 🔭 Currently working on
 
 
-- [ShenMian/sokoban](https://github.com/ShenMian/sokoban) (1 day ago)
+- [ShenMian/sokoban](https://github.com/ShenMian/sokoban) (today)
 - [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) (1 day ago)
 
 <details><summary>more...</summary>
 
-1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) (1 day ago)
+1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) (today)
 1. [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) (1 day ago)
 1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) (2 days ago)
 1. [ShenMian/tracker](https://github.com/ShenMian/tracker) (4 days ago)
