@@ -7,21 +7,21 @@ Currently learning [Rust] :crab:, game development, software security and deep l
 #### 🔭 Currently working on
 
 
-- [sokoban-lab/sokofetch](https://github.com/sokoban-lab/sokofetch) (3 days ago)
+- [ShenMian/agents](https://github.com/ShenMian/agents) (today)
 - [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) (3 days ago)
 
 <details><summary>more...</summary>
 
-1. [sokoban-lab/sokofetch](https://github.com/sokoban-lab/sokofetch) (3 days ago)
+1. [ShenMian/agents](https://github.com/ShenMian/agents) (today)
 1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) (3 days ago)
+1. [sokoban-lab/sokofetch](https://github.com/sokoban-lab/sokofetch) (3 days ago)
 1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) (4 days ago)
 1. [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) (5 days ago)
 1. [ShenMian/tracker](https://github.com/ShenMian/tracker) (1 week ago)
-1. [ShenMian/gomoku](https://github.com/ShenMian/gomoku) (1 week ago)
 1. [ShenMian/uno-cpp](https://github.com/ShenMian/uno-cpp) (1 week ago)
 1. [ShenMian/sokoban-cpp](https://github.com/ShenMian/sokoban-cpp) (1 week ago)
+1. [ShenMian/gomoku](https://github.com/ShenMian/gomoku) (1 week ago)
 1. [ShenMian/soukoban-cli](https://github.com/ShenMian/soukoban-cli) (1 week ago)
-1. [ShenMian/sokoban-rs](https://github.com/ShenMian/sokoban-rs) (2 weeks ago)
 </details>
 
 #### :hammer: Recent Pull Requests
