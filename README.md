@@ -7,19 +7,19 @@ Currently learning [Rust] :crab:, game development, software security and deep l
 #### 🔭 Currently working on
 
 
-- [ShenMian/icm42688p-rs](https://github.com/ShenMian/icm42688p-rs) (today)
 - [ShenMian/soukoban](https://github.com/ShenMian/soukoban) (today)
+- [ShenMian/icm42688p-rs](https://github.com/ShenMian/icm42688p-rs) (today)
 
 <details><summary>more...</summary>
 
-1. [ShenMian/icm42688p-rs](https://github.com/ShenMian/icm42688p-rs) (today)
 1. [ShenMian/soukoban](https://github.com/ShenMian/soukoban) (today)
+1. [ShenMian/icm42688p-rs](https://github.com/ShenMian/icm42688p-rs) (today)
+1. [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) (today)
+1. [ShenMian/agents](https://github.com/ShenMian/agents) (today)
 1. [ShenMian/soukoban-cli](https://github.com/ShenMian/soukoban-cli) (today)
-1. [ShenMian/agents](https://github.com/ShenMian/agents) (1 day ago)
 1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) (4 days ago)
 1. [sokoban-lab/sokofetch](https://github.com/sokoban-lab/sokofetch) (4 days ago)
 1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) (5 days ago)
-1. [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) (6 days ago)
 1. [ShenMian/tracker](https://github.com/ShenMian/tracker) (1 week ago)
 1. [ShenMian/uno-cpp](https://github.com/ShenMian/uno-cpp) (1 week ago)
 </details>
