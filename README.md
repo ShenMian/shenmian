@@ -47,13 +47,13 @@ Currently learning [Rust] :crab:, game development, software security and deep l
 #### :seedling: Latest releases I've contributed to
 
 
+- [ShenMian/sokoban](https://github.com/ShenMian/sokoban) ([v0.1.9](https://github.com/ShenMian/sokoban/releases/tag/v0.1.9), today) - A Sokoban game built with Godot and Rust.
 - [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) ([v0.0.12](https://github.com/ShenMian/inline-translator/releases/tag/v0.0.12), 5 days ago) - A lean inline web page translator.
-- [ShenMian/sokoban](https://github.com/ShenMian/sokoban) ([v0.1.8](https://github.com/ShenMian/sokoban/releases/tag/v0.1.8), 1 week ago) - A Sokoban game built with Godot and Rust.
 
 <details><summary>more...</summary>
 
+1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) ([v0.1.9](https://github.com/ShenMian/sokoban/releases/tag/v0.1.9), today) - A Sokoban game built with Godot and Rust.
 1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) ([v0.0.12](https://github.com/ShenMian/inline-translator/releases/tag/v0.0.12), 5 days ago) - A lean inline web page translator.
-1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) ([v0.1.8](https://github.com/ShenMian/sokoban/releases/tag/v0.1.8), 1 week ago) - A Sokoban game built with Godot and Rust.
 1. [ShenMian/tracker](https://github.com/ShenMian/tracker) ([v0.2.3](https://github.com/ShenMian/tracker/releases/tag/v0.2.3), 2 weeks ago) - A terminal-based real-time satellite tracking and orbit prediction application.
 1. [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) ([v0.1.2](https://github.com/sokoban-lab/sokovision/releases/tag/v0.1.2), 1 month ago) - Recognize Sokoban boards from screenshots and export them to XSB format.
 1. [sokoban-lab/festival-rs](https://github.com/sokoban-lab/festival-rs) ([v0.1.5](https://github.com/sokoban-lab/festival-rs/releases/tag/v0.1.5), 1 month ago) - An AI-assisted Rust port of Festival.
