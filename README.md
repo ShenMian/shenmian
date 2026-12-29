@@ -47,12 +47,12 @@ Currently learning [Rust] :crab:, game development, software security and deep l
 #### :seedling: Latest releases I've contributed to
 
 
-- [ShenMian/clockwork](https://github.com/ShenMian/clockwork) ([v0.1.1](https://github.com/ShenMian/clockwork/releases/tag/v0.1.1), today) - A modern 3D cube logic puzzle game inspired by Pushing Machine 3D.
+- [ShenMian/clockwork](https://github.com/ShenMian/clockwork) ([v0.1.2](https://github.com/ShenMian/clockwork/releases/tag/v0.1.2), today) - A modern 3D cube logic puzzle game inspired by Pushing Machine 3D.
 - [ShenMian/AbyssSeek](https://github.com/ShenMian/AbyssSeek) ([v0.1.0](https://github.com/ShenMian/AbyssSeek/releases/tag/v0.1.0), 1 day ago) - A native chat client for the DeepSeek API.
 
 <details><summary>more...</summary>
 
-1. [ShenMian/clockwork](https://github.com/ShenMian/clockwork) ([v0.1.1](https://github.com/ShenMian/clockwork/releases/tag/v0.1.1), today) - A modern 3D cube logic puzzle game inspired by Pushing Machine 3D.
+1. [ShenMian/clockwork](https://github.com/ShenMian/clockwork) ([v0.1.2](https://github.com/ShenMian/clockwork/releases/tag/v0.1.2), today) - A modern 3D cube logic puzzle game inspired by Pushing Machine 3D.
 1. [ShenMian/AbyssSeek](https://github.com/ShenMian/AbyssSeek) ([v0.1.0](https://github.com/ShenMian/AbyssSeek/releases/tag/v0.1.0), 1 day ago) - A native chat client for the DeepSeek API.
 1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) ([v0.1.9](https://github.com/ShenMian/sokoban/releases/tag/v0.1.9), 2 days ago) - A Sokoban game built with Godot and Rust.
 1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) ([v0.0.12](https://github.com/ShenMian/inline-translator/releases/tag/v0.0.12), 1 week ago) - A lean inline web page translator.
