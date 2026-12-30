@@ -8,19 +8,19 @@ Currently learning [Rust] :crab:, game development, software security and deep l
 
 
 - [ShenMian/clockwork](https://github.com/ShenMian/clockwork) (today)
-- [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) (1 day ago)
+- [ShenMian/abyssseek](https://github.com/ShenMian/abyssseek) (today)
 
 <details><summary>more...</summary>
 
 1. [ShenMian/clockwork](https://github.com/ShenMian/clockwork) (today)
-1. [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) (1 day ago)
+1. [ShenMian/abyssseek](https://github.com/ShenMian/abyssseek) (today)
 1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) (1 day ago)
 1. [sokoban-lab/sokoban-typst](https://github.com/sokoban-lab/sokoban-typst) (1 day ago)
-1. [ShenMian/tracker](https://github.com/ShenMian/tracker) (2 days ago)
-1. [ShenMian/AbyssSeek](https://github.com/ShenMian/AbyssSeek) (2 days ago)
+1. [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) (1 day ago)
 1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) (2 days ago)
+1. [ShenMian/tracker](https://github.com/ShenMian/tracker) (2 days ago)
 1. [sokoban-lab/boxman](https://github.com/sokoban-lab/boxman) (3 days ago)
-1. [ShenMian/soukoban-cli](https://github.com/ShenMian/soukoban-cli) (4 days ago)
+1. [ShenMian/icm42688p-rs](https://github.com/ShenMian/icm42688p-rs) (4 days ago)
 1. [ShenMian/soukoban](https://github.com/ShenMian/soukoban) (4 days ago)
 </details>
 
@@ -48,12 +48,12 @@ Currently learning [Rust] :crab:, game development, software security and deep l
 
 
 - [ShenMian/clockwork](https://github.com/ShenMian/clockwork) ([v0.1.4](https://github.com/ShenMian/clockwork/releases/tag/v0.1.4), today) - A modern 3D cube logic puzzle game inspired by Pushing Machine 3D.
-- [ShenMian/AbyssSeek](https://github.com/ShenMian/AbyssSeek) ([v0.1.0](https://github.com/ShenMian/AbyssSeek/releases/tag/v0.1.0), 2 days ago) - A native chat client for the DeepSeek API.
+- [ShenMian/abyssseek](https://github.com/ShenMian/abyssseek) ([v0.1.0](https://github.com/ShenMian/abyssseek/releases/tag/v0.1.0), 2 days ago) - A native chat client for the DeepSeek API.
 
 <details><summary>more...</summary>
 
 1. [ShenMian/clockwork](https://github.com/ShenMian/clockwork) ([v0.1.4](https://github.com/ShenMian/clockwork/releases/tag/v0.1.4), today) - A modern 3D cube logic puzzle game inspired by Pushing Machine 3D.
-1. [ShenMian/AbyssSeek](https://github.com/ShenMian/AbyssSeek) ([v0.1.0](https://github.com/ShenMian/AbyssSeek/releases/tag/v0.1.0), 2 days ago) - A native chat client for the DeepSeek API.
+1. [ShenMian/abyssseek](https://github.com/ShenMian/abyssseek) ([v0.1.0](https://github.com/ShenMian/abyssseek/releases/tag/v0.1.0), 2 days ago) - A native chat client for the DeepSeek API.
 1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) ([v0.1.9](https://github.com/ShenMian/sokoban/releases/tag/v0.1.9), 3 days ago) - A Sokoban game built with Godot and Rust.
 1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) ([v0.0.12](https://github.com/ShenMian/inline-translator/releases/tag/v0.0.12), 1 week ago) - A lean inline web page translator.
 1. [ShenMian/tracker](https://github.com/ShenMian/tracker) ([v0.2.3](https://github.com/ShenMian/tracker/releases/tag/v0.2.3), 3 weeks ago) - A terminal-based real-time satellite tracking and orbit prediction application.
