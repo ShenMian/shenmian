@@ -47,12 +47,12 @@ Currently learning [Rust] :crab:, game development, software security and deep l
 #### :seedling: Latest releases I've contributed to
 
 
-- [ShenMian/clockwork](https://github.com/ShenMian/clockwork) ([v0.1.9](https://github.com/ShenMian/clockwork/releases/tag/v0.1.9), today) - A modern 3D cube logic puzzle game inspired by Pushing Machine 3D.
+- [ShenMian/clockwork](https://github.com/ShenMian/clockwork) ([v0.1.10](https://github.com/ShenMian/clockwork/releases/tag/v0.1.10), today) - A modern 3D cube logic puzzle game inspired by Pushing Machine 3D.
 - [krahets/hello-algo](https://github.com/krahets/hello-algo) ([2.0.0](https://github.com/krahets/hello-algo/releases/tag/2.0.0), 2 days ago) - 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語、Русский、한국어，提供 Python, Java, C&#43;&#43;, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现
 
 <details><summary>more...</summary>
 
-1. [ShenMian/clockwork](https://github.com/ShenMian/clockwork) ([v0.1.9](https://github.com/ShenMian/clockwork/releases/tag/v0.1.9), today) - A modern 3D cube logic puzzle game inspired by Pushing Machine 3D.
+1. [ShenMian/clockwork](https://github.com/ShenMian/clockwork) ([v0.1.10](https://github.com/ShenMian/clockwork/releases/tag/v0.1.10), today) - A modern 3D cube logic puzzle game inspired by Pushing Machine 3D.
 1. [krahets/hello-algo](https://github.com/krahets/hello-algo) ([2.0.0](https://github.com/krahets/hello-algo/releases/tag/2.0.0), 2 days ago) - 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語、Русский、한국어，提供 Python, Java, C&#43;&#43;, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现
 1. [ShenMian/abyssseek](https://github.com/ShenMian/abyssseek) ([v0.1.0](https://github.com/ShenMian/abyssseek/releases/tag/v0.1.0), 5 days ago) - A native chat client for the DeepSeek API.
 1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) ([v0.1.9](https://github.com/ShenMian/sokoban/releases/tag/v0.1.9), 6 days ago) - A Sokoban game built with Godot and Rust.
