@@ -8,20 +8,20 @@ Currently learning [Rust] :crab:, game development, software security and deep l
 
 
 - [ShenMian/clockwork](https://github.com/ShenMian/clockwork) (today)
-- [ShenMian/abyssseek](https://github.com/ShenMian/abyssseek) (2 days ago)
+- [ShenMian/abyssseek](https://github.com/ShenMian/abyssseek) (3 days ago)
 
 <details><summary>more...</summary>
 
 1. [ShenMian/clockwork](https://github.com/ShenMian/clockwork) (today)
-1. [ShenMian/abyssseek](https://github.com/ShenMian/abyssseek) (2 days ago)
-1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) (3 days ago)
-1. [sokoban-lab/sokoban-typst](https://github.com/sokoban-lab/sokoban-typst) (3 days ago)
-1. [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) (3 days ago)
-1. [ShenMian/tracker](https://github.com/ShenMian/tracker) (4 days ago)
-1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) (4 days ago)
-1. [sokoban-lab/boxman](https://github.com/sokoban-lab/boxman) (5 days ago)
-1. [ShenMian/icm42688p-rs](https://github.com/ShenMian/icm42688p-rs) (6 days ago)
-1. [ShenMian/soukoban](https://github.com/ShenMian/soukoban) (6 days ago)
+1. [ShenMian/abyssseek](https://github.com/ShenMian/abyssseek) (3 days ago)
+1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) (4 days ago)
+1. [sokoban-lab/sokoban-typst](https://github.com/sokoban-lab/sokoban-typst) (4 days ago)
+1. [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) (4 days ago)
+1. [ShenMian/tracker](https://github.com/ShenMian/tracker) (5 days ago)
+1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) (5 days ago)
+1. [sokoban-lab/boxman](https://github.com/sokoban-lab/boxman) (6 days ago)
+1. [ShenMian/icm42688p-rs](https://github.com/ShenMian/icm42688p-rs) (1 week ago)
+1. [ShenMian/soukoban](https://github.com/ShenMian/soukoban) (1 week ago)
 </details>
 
 #### :hammer: Recent Pull Requests
@@ -47,15 +47,15 @@ Currently learning [Rust] :crab:, game development, software security and deep l
 #### :seedling: Latest releases I've contributed to
 
 
-- [ShenMian/clockwork](https://github.com/ShenMian/clockwork) ([v0.1.8](https://github.com/ShenMian/clockwork/releases/tag/v0.1.8), today) - A modern 3D cube logic puzzle game inspired by Pushing Machine 3D.
-- [krahets/hello-algo](https://github.com/krahets/hello-algo) ([2.0.0](https://github.com/krahets/hello-algo/releases/tag/2.0.0), 1 day ago) - 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語、Русский、한국어，提供 Python, Java, C&#43;&#43;, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现
+- [ShenMian/clockwork](https://github.com/ShenMian/clockwork) ([v0.1.9](https://github.com/ShenMian/clockwork/releases/tag/v0.1.9), today) - A modern 3D cube logic puzzle game inspired by Pushing Machine 3D.
+- [krahets/hello-algo](https://github.com/krahets/hello-algo) ([2.0.0](https://github.com/krahets/hello-algo/releases/tag/2.0.0), 2 days ago) - 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語、Русский、한국어，提供 Python, Java, C&#43;&#43;, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现
 
 <details><summary>more...</summary>
 
-1. [ShenMian/clockwork](https://github.com/ShenMian/clockwork) ([v0.1.8](https://github.com/ShenMian/clockwork/releases/tag/v0.1.8), today) - A modern 3D cube logic puzzle game inspired by Pushing Machine 3D.
-1. [krahets/hello-algo](https://github.com/krahets/hello-algo) ([2.0.0](https://github.com/krahets/hello-algo/releases/tag/2.0.0), 1 day ago) - 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語、Русский、한국어，提供 Python, Java, C&#43;&#43;, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现
-1. [ShenMian/abyssseek](https://github.com/ShenMian/abyssseek) ([v0.1.0](https://github.com/ShenMian/abyssseek/releases/tag/v0.1.0), 4 days ago) - A native chat client for the DeepSeek API.
-1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) ([v0.1.9](https://github.com/ShenMian/sokoban/releases/tag/v0.1.9), 5 days ago) - A Sokoban game built with Godot and Rust.
+1. [ShenMian/clockwork](https://github.com/ShenMian/clockwork) ([v0.1.9](https://github.com/ShenMian/clockwork/releases/tag/v0.1.9), today) - A modern 3D cube logic puzzle game inspired by Pushing Machine 3D.
+1. [krahets/hello-algo](https://github.com/krahets/hello-algo) ([2.0.0](https://github.com/krahets/hello-algo/releases/tag/2.0.0), 2 days ago) - 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語、Русский、한국어，提供 Python, Java, C&#43;&#43;, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现
+1. [ShenMian/abyssseek](https://github.com/ShenMian/abyssseek) ([v0.1.0](https://github.com/ShenMian/abyssseek/releases/tag/v0.1.0), 5 days ago) - A native chat client for the DeepSeek API.
+1. [ShenMian/sokoban](https://github.com/ShenMian/sokoban) ([v0.1.9](https://github.com/ShenMian/sokoban/releases/tag/v0.1.9), 6 days ago) - A Sokoban game built with Godot and Rust.
 1. [ShenMian/inline-translator](https://github.com/ShenMian/inline-translator) ([v0.0.12](https://github.com/ShenMian/inline-translator/releases/tag/v0.0.12), 1 week ago) - A lean inline web page translator.
 1. [ShenMian/tracker](https://github.com/ShenMian/tracker) ([v0.2.3](https://github.com/ShenMian/tracker/releases/tag/v0.2.3), 3 weeks ago) - A terminal-based real-time satellite tracking and orbit prediction application.
 1. [sokoban-lab/sokovision](https://github.com/sokoban-lab/sokovision) ([v0.1.2](https://github.com/sokoban-lab/sokovision/releases/tag/v0.1.2), 1 month ago) - Recognize Sokoban boards from screenshots and export them to XSB format.
